@@ -1,8 +1,8 @@
 {
   "app": "Chuletitas",
   "channel": "v2",
-  "version": "2.4.65",
-  "updatedAt": "2026-12-07T21:37:19+00:00",
+  "version": "2.4.66",
+  "updatedAt": "2026-12-07T22:29:03+00:00",
   "files": [
     {
       "file": "Assets/amigo.jpg",
@@ -169,13 +169,13 @@
     {
       "file": "Chuletitas.dll",
       "url": "https://raw.githubusercontent.com/rickgam34/chuletitas-channel/main/files/Chuletitas.dll",
-      "sha256": "ade567cac6e36036be246cf0727d8facd5a832e93c5d7ee740ca112a12770d9b",
+      "sha256": "f74996d648e3fd87f7c51b90f405a9ae3b55de3cd99f56c71f9337807355e751",
       "size": 2787328
     },
     {
       "file": "Chuletitas.exe",
       "url": "https://raw.githubusercontent.com/rickgam34/chuletitas-channel/main/files/Chuletitas.exe",
-      "sha256": "6ae606f451addb42e97695f63a9e26f351233d952f2f33c5a69b7a41b4700f80",
+      "sha256": "afe5e6b204b366d73845a123297c60ad144106f4c5d899119b0ddc9c92a49eda",
       "size": 184832
     },
     {
