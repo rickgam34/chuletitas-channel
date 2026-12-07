@@ -1,8 +1,8 @@
 {
   "app": "Chuletitas",
   "channel": "v2",
-  "version": "2.4.64",
-  "updatedAt": "2026-12-07T21:23:12+00:00",
+  "version": "2.4.65",
+  "updatedAt": "2026-12-07T21:37:19+00:00",
   "files": [
     {
       "file": "Assets/amigo.jpg",
@@ -133,32 +133,32 @@
     {
       "file": "Chuletitas.Contracts.dll",
       "url": "https://raw.githubusercontent.com/rickgam34/chuletitas-channel/main/files/Chuletitas.Contracts.dll",
-      "sha256": "f93e282933e667a539256aea82939ef70b3d7e512d6b6b757002880f570001c3",
-      "size": 103424
+      "sha256": "3f4e2e26e3c9094a4822488602ca82c2fc495c198bb6cf0c627ead1fdca7fda6",
+      "size": 99840
     },
     {
       "file": "Chuletitas.Module.CrashReporter.dll",
       "url": "https://raw.githubusercontent.com/rickgam34/chuletitas-channel/main/files/Chuletitas.Module.CrashReporter.dll",
-      "sha256": "c602408529b422ca811ad4ce0e9a5b11364ea953c46769f544c386bb558dcbfe",
-      "size": 19968
+      "sha256": "f5cf7feebd81b896223c5b1d1c6cc208a0ab9d34f788db754d3626e4fea2e371",
+      "size": 19456
     },
     {
       "file": "Chuletitas.Module.CreatorServices.dll",
       "url": "https://raw.githubusercontent.com/rickgam34/chuletitas-channel/main/files/Chuletitas.Module.CreatorServices.dll",
-      "sha256": "eedcebaaa41fd89f3183227815aafa05da923a035a9163c1d5c7ded8060a646e",
-      "size": 55808
+      "sha256": "a730aacd8a19cddbc5aac13eeda33706c300cddcf6701bd1404814744d6bf490",
+      "size": 54272
     },
     {
       "file": "Chuletitas.Module.Game.dll",
       "url": "https://raw.githubusercontent.com/rickgam34/chuletitas-channel/main/files/Chuletitas.Module.Game.dll",
-      "sha256": "bcefc6e9e01d021d6d3d6eac867bcd1af2dbaf52d5b15b5dce6b52ebbd8915aa",
-      "size": 181248
+      "sha256": "09733de70f35e6932be81f6bd56e77ef27cac4f69ca2e02ffb6f31c2e69ab3fb",
+      "size": 179200
     },
     {
       "file": "Chuletitas.Module.Profiles.dll",
       "url": "https://raw.githubusercontent.com/rickgam34/chuletitas-channel/main/files/Chuletitas.Module.Profiles.dll",
-      "sha256": "a309fbdf12c6fd2decf8774bd806aae0ff56120cae8d66e4abcab922ac11fc2e",
-      "size": 49152
+      "sha256": "c84750d278ee15146227664c1f23cbae6f65a1b7580948c11e83ae0a9bc593f0",
+      "size": 46592
     },
     {
       "file": "Chuletitas.deps.json",
@@ -169,13 +169,13 @@
     {
       "file": "Chuletitas.dll",
       "url": "https://raw.githubusercontent.com/rickgam34/chuletitas-channel/main/files/Chuletitas.dll",
-      "sha256": "2405d7b42418e4cd571371b872fd481d7c495398bc3c07544c87804e4583f0ec",
-      "size": 19672064
+      "sha256": "ade567cac6e36036be246cf0727d8facd5a832e93c5d7ee740ca112a12770d9b",
+      "size": 2787328
     },
     {
       "file": "Chuletitas.exe",
       "url": "https://raw.githubusercontent.com/rickgam34/chuletitas-channel/main/files/Chuletitas.exe",
-      "sha256": "42a249331f42bc154ca4d9eb4468beea7cc043a6f5917783acdf78e732d6b76c",
+      "sha256": "6ae606f451addb42e97695f63a9e26f351233d952f2f33c5a69b7a41b4700f80",
       "size": 184832
     },
     {
@@ -1385,5 +1385,5 @@
       "size": 100648
     }
   ],
-  "releaseNotes": "v2.4.64: redise\u00f1o F-Tech self-contained (runtime .NET incluido, ya no pide instalar .NET)"
+  "releaseNotes": "v2.4.65: redise\u00f1o F-Tech con runtime .NET incluido (self-contained, ya no pide instalar .NET)"
 }
