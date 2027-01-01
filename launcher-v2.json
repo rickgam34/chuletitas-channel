@@ -1,8 +1,8 @@
 {
   "app": "Chuletitas",
   "channel": "v2",
-  "version": "2.4.75",
-  "updatedAt": "2027-01-01T21:06:04+00:00",
+  "version": "2.4.76",
+  "updatedAt": "2027-01-01T21:31:34+00:00",
   "files": [
     {
       "file": "Assets/amigo.jpg",
@@ -133,49 +133,49 @@
     {
       "file": "Chuletitas.Contracts.dll",
       "url": "https://raw.githubusercontent.com/rickgam34/chuletitas-channel/main/files/Chuletitas.Contracts.dll",
-      "sha256": "62addee5d6f4cc3a3278278702bd2ad8d45b739525868bbe16f88751433a06fa",
+      "sha256": "976bb19e03b7ed1ef086d6575d273724f1b3f6683ad7081ce25a00240427ad62",
       "size": 100864
     },
     {
       "file": "Chuletitas.Module.CrashReporter.dll",
       "url": "https://raw.githubusercontent.com/rickgam34/chuletitas-channel/main/files/Chuletitas.Module.CrashReporter.dll",
-      "sha256": "186f94f69bb991f3b3e05bcbd13dc9177f6a51fc838ec68c613b52e232ad2997",
+      "sha256": "68f86d9af0d7a7307ebb99a1cd2a9138b09b6e2e2fa09ab1a0d075b69dbf6d66",
       "size": 19968
     },
     {
       "file": "Chuletitas.Module.CreatorServices.dll",
       "url": "https://raw.githubusercontent.com/rickgam34/chuletitas-channel/main/files/Chuletitas.Module.CreatorServices.dll",
-      "sha256": "bb143bf5df7bd5ac39be9213c7a954b965c8a775336fdb846220a3d8bb3bce5f",
+      "sha256": "633b45e5d679fd68d0350305020ef504b6cb2b347f02a3c3bb1da6e12d8289e4",
       "size": 55808
     },
     {
       "file": "Chuletitas.Module.Game.dll",
       "url": "https://raw.githubusercontent.com/rickgam34/chuletitas-channel/main/files/Chuletitas.Module.Game.dll",
-      "sha256": "40ed98cb51db230f049f02505094971f47918e6d54112096445cb91e1a8e5ab4",
-      "size": 1580544
+      "sha256": "09ce75e95198101913d34c39ede139893ac72a39164667443c884183b40f28e2",
+      "size": 1585152
     },
     {
       "file": "Chuletitas.Module.Profiles.dll",
       "url": "https://raw.githubusercontent.com/rickgam34/chuletitas-channel/main/files/Chuletitas.Module.Profiles.dll",
-      "sha256": "b6053778222b0179ff7971a86dba1824cbf2e05eee08c57c76ec54b0da44d869",
+      "sha256": "e07f7ddaff57c3adc0fccf6cba760d31532e47e4defa22d30e38439cd0214699",
       "size": 58368
     },
     {
       "file": "Chuletitas.deps.json",
       "url": "https://raw.githubusercontent.com/rickgam34/chuletitas-channel/main/files/Chuletitas.deps.json",
-      "sha256": "4e3af28c78da8af60d4b409b86874a3247a3109fe6ac2d8322d98e0de2bc9055",
+      "sha256": "6111d5917893736d8670afefcf3b23491c8badeb3d58964d1f67ac6aaf16b65e",
       "size": 50112
     },
     {
       "file": "Chuletitas.dll",
       "url": "https://raw.githubusercontent.com/rickgam34/chuletitas-channel/main/files/Chuletitas.dll",
-      "sha256": "eb6d5fb49eb8ec203d1e63941ce2ff464e620fc4e445529e8862d611974ed4a9",
+      "sha256": "bd95007b6bc2691bd5adb7d1272e7376beee4d247ab9e5093d25bc67788c3306",
       "size": 19689984
     },
     {
       "file": "Chuletitas.exe",
       "url": "https://raw.githubusercontent.com/rickgam34/chuletitas-channel/main/files/Chuletitas.exe",
-      "sha256": "462f71d4a20fd7d3e6d5148345231bbf05ce952382969658db374d9e818ac602",
+      "sha256": "99131df5c3764d6041b51fb26cfe53428d6724b94888bdcf4672bd9b749dbbef",
       "size": 184832
     },
     {
@@ -1385,5 +1385,5 @@
       "size": 100648
     }
   ],
-  "releaseNotes": "Chuletitas 2.4.75: Eliminar perfil ya no bloquea por el servidor Java; solo bloquea si corre el cliente de esa instancia. Confirmaci\u00f3n inline conservando mundos/options por defecto, loader del manifiesto, progreso real de descarga e instalaci\u00f3n, cuarentena de mods fuera del perfil."
+  "releaseNotes": "Chuletitas 2.4.76: los servidores en fondo ya no son invisibles. Si un servidor ya estaba encendido, Chuletitas lo adopta y lo muestra ENCENDIDO con su log en consola; INICIAR ya no lanza un segundo que mor\u00eda por bloqueo del mundo. Detener un servidor adoptado es seguro por RCON, nunca a la fuerza."
 }
