@@ -1,8 +1,8 @@
 {
   "app": "Chuletitas",
   "channel": "v2",
-  "version": "2.4.71",
-  "updatedAt": "2026-12-31T22:24:52+00:00",
+  "version": "2.4.72",
+  "updatedAt": "2027-01-01T00:14:02+00:00",
   "files": [
     {
       "file": "Assets/amigo.jpg",
@@ -133,49 +133,49 @@
     {
       "file": "Chuletitas.Contracts.dll",
       "url": "https://raw.githubusercontent.com/rickgam34/chuletitas-channel/main/files/Chuletitas.Contracts.dll",
-      "sha256": "76da6e55f97499fe1ec84121add2efaa3858141b4188b9b529cc2131b333aa7e",
-      "size": 99840
+      "sha256": "89ce02fc53913b64dddda9c05176a50448e4ad7c8aabf85af6f276e872313087",
+      "size": 100352
     },
     {
       "file": "Chuletitas.Module.CrashReporter.dll",
       "url": "https://raw.githubusercontent.com/rickgam34/chuletitas-channel/main/files/Chuletitas.Module.CrashReporter.dll",
-      "sha256": "8852bc57d820cac94eeb25e7a196aa70d23c1992f61f213dcbed5427aaee3db5",
+      "sha256": "a3aea9c5fe570fbfc34e16b8467c3f6753ffb92deb74e5ae06e7364d9396b554",
       "size": 19968
     },
     {
       "file": "Chuletitas.Module.CreatorServices.dll",
       "url": "https://raw.githubusercontent.com/rickgam34/chuletitas-channel/main/files/Chuletitas.Module.CreatorServices.dll",
-      "sha256": "cef07252cbfebec69bbe5e735c7f0ade455139ac715f53fded591da61cba8022",
+      "sha256": "43855622a5500b837b732099280c6a0e63f38b8b3be3ca5c5f735484db68ba72",
       "size": 55808
     },
     {
       "file": "Chuletitas.Module.Game.dll",
       "url": "https://raw.githubusercontent.com/rickgam34/chuletitas-channel/main/files/Chuletitas.Module.Game.dll",
-      "sha256": "548dbbd1bdcb88a158ad30365ee4405cefc10d625c5b07997c48978ec11c7ca5",
+      "sha256": "1e66f7ee02102b93fad5c6c56eaf8f722a58f9ce0ecd446f6ea94cef1847b356",
       "size": 1580544
     },
     {
       "file": "Chuletitas.Module.Profiles.dll",
       "url": "https://raw.githubusercontent.com/rickgam34/chuletitas-channel/main/files/Chuletitas.Module.Profiles.dll",
-      "sha256": "71a70d9f724897b19e727cb4c7d8d661672a301c4ba9fd0bfb65bdffb21fbfc1",
+      "sha256": "c3e96d781af0571c2938870a979ec610462b6c6e1853ddf48e0a9b81fc12fd61",
       "size": 46080
     },
     {
       "file": "Chuletitas.deps.json",
       "url": "https://raw.githubusercontent.com/rickgam34/chuletitas-channel/main/files/Chuletitas.deps.json",
-      "sha256": "b314cc9802bd6a0bed3eeccfca9b21adec402f1d31125f6e623bda2bf878cfe1",
+      "sha256": "2f208a50d1a68826f805038c28dbeff6425d18aa7db8c4903d1a6b3df3eaee33",
       "size": 50112
     },
     {
       "file": "Chuletitas.dll",
       "url": "https://raw.githubusercontent.com/rickgam34/chuletitas-channel/main/files/Chuletitas.dll",
-      "sha256": "c53411ac4127eb4388b503b3d1c9d89cd53fa66b8696c8f45a6591a0d0696c50",
+      "sha256": "d3cc321ac58164e264e2aba16422fe7440dd8fd773939dd872695b7f2af8e56a",
       "size": 19680256
     },
     {
       "file": "Chuletitas.exe",
       "url": "https://raw.githubusercontent.com/rickgam34/chuletitas-channel/main/files/Chuletitas.exe",
-      "sha256": "ba3a3651dd1973f08d1ea94f97cfeb4a6db698c9bc42defe0b6b92a108d81bcf",
+      "sha256": "d7a5025ae2bb4862b42cebf96e4d3de884e97a76127b979ba59a54d700323181",
       "size": 184832
     },
     {
@@ -1385,5 +1385,5 @@
       "size": 100648
     }
   ],
-  "releaseNotes": "Chuletitas 2.4.71\n\n- Consola de servidores en vivo: ahora sigue logs/latest.log de NeoForge, as\u00ed se ve el log completo al iniciar el servidor.\n- Incluye las mejoras de la 2.4.70: heap real, TPS correcto, estilo F-Tech y ajustes del jugador protegidos al sincronizar."
+  "releaseNotes": "Chuletitas 2.4.72\n\n- Cliente con tuning GC: el juego ahora lanza con flags G1 de pausa corta (50 ms) y deduplicaci\u00f3n de strings, menos tirones con 4 GB de RAM.\n- Incluye las mejoras de la 2.4.71: consola de servidores en vivo, heap real, TPS correcto, estilo F-Tech y ajustes del jugador protegidos al sincronizar."
 }
